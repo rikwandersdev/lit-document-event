@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/gitaarik/lit-document-event.git"
+    "url": "git+ssh://git@github.com/rikwandersdev/lit-document-event.git"
   },
   "keywords": [
     "LitElement",
@@ -21,9 +21,9 @@
   "author": "gitaarik",
   "license": "LGPL-3.0-or-later",
   "bugs": {
-    "url": "https://github.com/gitaarik/lit-document-event/issues"
+    "url": "https://github.com/rikwandersdev/lit-document-event/issues"
   },
-  "homepage": "https://github.com/gitaarik/lit-document-event#readme",
+  "homepage": "https://github.com/rikwandersdev/lit-document-event#readme",
   "dependencies": {
     "lit-element": "^2.4.0"
   }

@@ -28,10 +28,10 @@ the listener will be removed.
 
 ## Docs
 
-For more info, [check the docs](https://gitaarik.github.io/lit-document-event/build/).
+For more info, [check the docs](https://rikwandersdev.github.io/lit-document-event/build/).
 
 
 ## Also see
 
-- [LitStyle](https://github.com/gitaarik/lit-style) - Shared component styles for LitElement 
-- [LitState](https://github.com/gitaarik/lit-state) - Simple shared app state management for LitElement
+- [LitStyle](https://github.com/rikwandersdev/lit-style) - Shared component styles for LitElement 
+- [LitState](https://github.com/rikwandersdev/lit-state) - Simple shared app state management for LitElement
